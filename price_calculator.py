@@ -1,7 +1,8 @@
-def calculate_price(price, quantity):
+def calculate_price(price, quantity, discount=0):
     if price < 0 or quantity < 0:
         raise ValueError("Invalid input")
     total = price * quantity
-    return total
+    return total * (1 - discount / 100)
 
-print(calculate_price(100, 3))
+print(calculate_price(100, 3, 0))
+
