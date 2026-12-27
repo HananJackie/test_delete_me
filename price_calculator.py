@@ -6,3 +6,4 @@ def calculate_price(price, quantity, discount=0):
 
 print(calculate_price(100, 3, 0))
 
+# Todo: demonstrate git stash
